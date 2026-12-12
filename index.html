@@ -14,7 +14,7 @@
     for (var i = 0; i < parts.length; i += 1) {
       var response = await fetch(parts[i]);
       if (!response.ok) throw new Error(parts[i] + ' ' + response.status);
-      out += await response.text();
+      out += (await response.text()).replace(/\r?\n$/, '');
     }
     return out;
   };
