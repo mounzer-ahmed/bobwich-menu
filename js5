@@ -1,0 +1,83 @@
++"})]})]})]},F.key))}),(0,he.jsxs)("div",{className:"menu-total",children:[(0,he.jsx)("span",{children:"\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A"}),(0,he.jsx)("span",{className:"menu-total-value",children:bo(H)})]}),(0,he.jsx)(qh,{label:"\u0627\u0644\u0641\u0631\u0639",options:os.map(F=>({value:F.value,label:F.label})),value:i,onChange:s}),(0,he.jsx)("p",{className:"menu-note",children:O.detail}),(0,he.jsx)(qh,{label:"\u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645",options:[{value:"delivery",label:"\u062A\u0648\u0635\u064A\u0644"},{value:"pickup",label:"\u0627\u0633\u062A\u0644\u0627\u0645 \u0645\u0646 \u0627\u0644\u0641\u0631\u0639"}],value:u,onChange:c}),(0,he.jsx)(as,{label:"\u0627\u0644\u0627\u0633\u0645",value:f,onChange:h}),(0,he.jsx)(as,{label:"\u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644",value:m,onChange:v}),u==="delivery"?(0,he.jsx)(as,{label:"\u0627\u0644\u0639\u0646\u0648\u0627\u0646",value:y,onChange:x}):null,(0,he.jsx)(as,{label:"\u0645\u0644\u0627\u062D\u0638\u0627\u062A (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)",value:k,onChange:S}),P?(0,he.jsx)(K2,{variant:"primary",onClick:()=>w(P),children:"\u0627\u0628\u0639\u062A \u0627\u0644\u0637\u0644\u0628 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628"}):(0,he.jsx)(W2,{href:Z,variant:"primary",children:"\u0627\u0628\u0639\u062A \u0627\u0644\u0637\u0644\u0628 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628"}),b?(0,he.jsx)("p",{className:"menu-problem",children:b}):null,(0,he.jsx)("p",{className:"menu-note",children:"\u0627\u0644\u0644\u064A\u0646\u0643 \u0628\u064A\u0641\u062A\u062D \u0648\u0627\u062A\u0633\u0627\u0628 \u0628\u0631\u0633\u0627\u0644\u0629 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0643\u0627\u0645\u0644\u060C \u0648\u0627\u0646\u062A \u0627\u0644\u0644\u064A \u0628\u062A\u062F\u0648\u0633 \u0625\u0631\u0633\u0627\u0644."})]})}),(0,he.jsxs)(Vh,{label:"\u0642\u0628\u0644 \u0645\u0627 \u062A\u0637\u0644\u0628",children:[(0,he.jsx)(Y2,{items:[{label:"\u0627\u0644\u062E\u0637 \u0627\u0644\u0633\u0627\u062E\u0646",value:Fa.hotline},{label:"\u0627\u0644\u0641\u0631\u0648\u0639",value:"3 \u0641\u0631\u0648\u0639 \u0641\u064A \u0637\u0646\u0637\u0627"},{label:"\u0627\u0644\u0645\u0646\u064A\u0648",value:"68 \u0635\u0646\u0641 \u0641\u064A 8 \u0623\u0642\u0633\u0627\u0645"},{label:"\u0627\u0644\u062A\u0648\u0635\u064A\u0644 \u0648\u0627\u0644\u062F\u0641\u0639",value:"\u0628\u064A\u062A\u0641\u0642\u0648\u0627 \u0645\u0639 \u0627\u0644\u0641\u0631\u0639 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628"}]}),(0,he.jsxs)(G2,{children:["\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0645\u062A\u0627\u062E\u062F\u0629 \u0645\u0646 \u0635\u0648\u0631 \u0627\u0644\u0645\u0646\u064A\u0648 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0639\u0644\u0649"," ",(0,he.jsx)(t5,{href:Fa.menuSource,children:"\u0645\u0646\u064A\u0648 \u0628\u0648\u0628 \u0648\u064A\u062A\u0634"}),"\u060C \u0622\u062E\u0631 \u062A\u062D\u062F\u064A\u062B \u0644\u0644\u0645\u0646\u064A\u0648 ",Fa.menuUpdated,"."]})]}),(0,he.jsx)(Z2,{title:"\u062F\u064A \u0646\u0633\u062E\u0629 \u062A\u062C\u0631\u064A\u0628\u064A\u0629",tone:"note",children:"\u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0645\u0639\u0645\u0648\u0644\u0629 \u0644\u0639\u0631\u0636 \u0627\u0644\u0641\u0643\u0631\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0637\u0639\u0645. \u0627\u0644\u0637\u0644\u0628 \u0628\u064A\u062A\u0628\u0639\u062A \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628 \u0635\u0627\u062D\u0628 \u0627\u0644\u0646\u0633\u062E\u0629\u060C \u0648\u0645\u0634 \u0628\u064A\u0648\u0635\u0644 \u0644\u0644\u0645\u0637\u0639\u0645."}),(0,he.jsxs)(X2,{children:["\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0645\u0646 \u0645\u0646\u064A\u0648 \u0628\u0648\u0628 \u0648\u064A\u062A\u0634 \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0627\u062A\u0623\u0643\u062F\u062A \u0645\u0646\u0647\u0627 \u0641\u064A ",Fa.checkedOn,". \u0645\u0641\u064A\u0634 \u0637\u0644\u0628 \u0627\u062A\u0628\u0639\u062A \u0645\u0646 \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A."]})]})}var c5=Ko(is());document.title="STARTED";var O9=document.getElementById("root");try{(0,u5.createRoot)(O9).render((0,c5.jsx)(s5,{})),document.title="RENDERED"}catch(e){document.title="THREW: "+String(e)}})();
+/*! Bundled license information:
+
+classnames/index.js:
+  (*!
+  	Copyright (c) 2018 Jed Watson.
+  	Licensed under the MIT License (MIT), see
+  	http://jedwatson.github.io/classnames
+  *)
+*/
+/*! Bundled license information:
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react-jsx-runtime.production.min.js:
+  (**
+   * @license React
+   * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+scheduler/cjs/scheduler.production.min.js:
+  (**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-dom/cjs/react-dom.production.min.js:
+  (**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-router/dist/development/chunk-BV7QT456.mjs:
+react-router/dist/development/chunk-HT4INDD5.mjs:
+react-router/dist/development/dom-export.mjs:
+react-router/dist/development/index.mjs:
+  (**
+   * react-router v7.18.3
+   *
+   * Copyright (c) Remix Software Inc.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE.md file in the root directory of this source tree.
+   *
+   * @license MIT
+   *)
+
+react-router-dom/dist/index.mjs:
+  (**
+   * react-router-dom v7.18.3
+   *
+   * Copyright (c) Remix Software Inc.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE.md file in the root directory of this source tree.
+   *
+   * @license MIT
+   *)
+*/
