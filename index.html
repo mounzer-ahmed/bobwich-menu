@@ -5,7 +5,33 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بوب ويتش — اطلب في ثانية</title>
 <meta name="description" content="منيو بوب ويتش كامل بأسعاره، اطلب في ثانية وطلبك يوصل على واتساب.">
-<link rel="stylesheet" href="main.css">
 </head>
-<body><div id="root"></div><script src="main.js"></script></body>
+<body><div id="root"></div>
+<script>
+(async function () {
+  var load = async function (parts) {
+    var out = '';
+    for (var i = 0; i < parts.length; i += 1) {
+      var response = await fetch(parts[i]);
+      if (!response.ok) throw new Error(parts[i] + ' ' + response.status);
+      out += await response.text();
+    }
+    return out;
+  };
+  try {
+    var css = await load(["css1","css2","css3"]);
+    var style = document.createElement('style');
+    style.textContent = css;
+    document.head.appendChild(style);
+    var code = await load(["js1","js2","js3","js4","js5"]);
+    new Function(code)();
+  } catch (error) {
+    var note = document.createElement('p');
+    note.style.cssText = 'padding:24px;font:16px/1.6 sans-serif';
+    note.textContent = 'الصفحة محتاجة اتصال بالإنترنت.';
+    document.body.appendChild(note);
+  }
+})();
+</script>
+</body>
 </html>
