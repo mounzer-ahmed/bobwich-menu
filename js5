@@ -1,24 +1,4 @@
-627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0645\u0639\u0645\u0648\u0644\u0629 \u0644\u0639\u0631\u0636 \u0627\u0644\u0641\u0643\u0631\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0637\u0639\u0645. \u0627\u0644\u0637\u0644\u0628 \u0628\u064A\u062A\u0628\u0639\u062A \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628 \u0635\u0627\u062D\u0628 \u0627\u0644\u0646\u0633\u062E\u0629\u060C \u0648\u0645\u0634 \u0628\u064A\u0648\u0635\u0644 \u0644\u0644\u0645\u0637\u0639\u0645."}),(0,he.jsxs)(Z2,{children:["\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0645\u0646 \u0645\u0646\u064A\u0648 \u0628\u0648\u0628 \u0648\u064A\u062A\u0634 \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0627\u062A\u0623\u0643\u062F\u062A \u0645\u0646\u0647\u0627 \u0641\u064A ",Fa.checkedOn,". \u0645\u0641\u064A\u0634 \u0637\u0644\u0628 \u0627\u062A\u0628\u0639\u062A \u0645\u0646 \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A."]})]})}var cw=Yo(os());document.title="STARTED";var z9=document.getElementById("root");try{(0,uw.createRoot)(z9).render((0,cw.jsx)(sw,{})),document.title="RENDERED"}catch(e){document.title="THREW: "+String(e)}})();
-/*! Bundled license information:
-
-classnames/index.js:
-  (*!
-  	Copyright (c) 2018 Jed Watson.
-  	Licensed under the MIT License (MIT), see
-  	http://jedwatson.github.io/classnames
-  *)
-*/
-/*! Bundled license information:
-
-react/cjs/react.production.min.js:
-  (**
-   * @license React
-   * react.production.min.js
-   *
-   * Copyright (c) Facebook, Inc. and its affiliates.
-   *
-   * This source code is licensed under the MIT license found in the
-   * LICENSE file in the root directory of this source tree.
+ * LICENSE file in the root directory of this source tree.
    *)
 
 react/cjs/react-jsx-runtime.production.min.js:
